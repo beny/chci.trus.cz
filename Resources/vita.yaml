@@ -11,25 +11,10 @@
 # - url: https://www.lego.com/cs-cz/product/...
 #   title: Název
 
-- url: https://www.alza.cz/herni-klavesnice/18853599.htm
-  title: Herní klávesnice
-  description: Nějaká pěkná herní klávesnice s podsvícením
-  image: /images/gaming-keyboard.svg
-
-- url: https://www.razer.com/gaming-mice/minecraft-razer-cobra/RZ01-04650200-R3M1
-  title: Razer Cobra - Minecraft Edition
-  description: Herní myš v Minecraft designu
-  image: https://assets3.razerzone.com/IpDA77G2NpJLxJ3TRhVPQ3E6hnY=/1500x1000/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh25%2Fh99%2F9877650112542%2Fcobra-minecraft-500x500.png
-
 - url: https://geometrydashstore.com/product/large-mouse-pad-game-geometry-dash-desk-mouse-pad/
   title: Podložka pod myš a klávesnici Geometry Dash
   description: Velká herní podložka pod myš a klávesnici, 60 × 30 cm
   image: https://geometrydashstore.com/wp-content/uploads/2025/12/See8b78375388444ba956f9f6a4f13845o.webp
-
-- url: https://www.legohouse.com/
-  title: Výlet do LEGO House
-  description: Zážitek místo věci - společný výlet do LEGO House v dánském Billundu
-  image: https://images.contentstack.io/v3/assets/blt0f30cde51fb2f22c/bltc3b9053980273b3a/698b16c11ab63ed13b27cb5e/lego-house-fan-tour.jpg
 
 - url: https://store.steampowered.com/hardware/steammachine
   title: Steam Machine
@@ -40,11 +25,6 @@
   title: LEGO Minecraft Pracovní stůl (21265)
   description: Ponk z Minecraftu s 12 mini biomy uvnitř a 8 mikrofigurkami
   image: https://images.brickset.com/sets/images/21265-1.jpg
-
-- url: https://www.lego.com/cs-cz/product/mini-biomes-21589
-  title: LEGO Minecraft Mini biomy (21589)
-  description: Pět vyjímatelných mini biomů s oboustranným pozadím den/noc a 5 mikrofigurkami
-  image: https://images.brickset.com/sets/images/21589-1.jpg
 
 - url: https://geometrydashstore.com/product/2025-new-geometry-dash-game-plush-toy/?attribute_pa_color=a&attribute_pa_height=12cm
   title: Plyšák Geometry Dash - žlutý
